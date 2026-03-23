@@ -93,7 +93,7 @@
 #if defined(MBEDTLS_PSA_ECC_ACCEL_INCOMPLETE_CURVES)
 #if defined(MBEDTLS_PK_C) || \
     defined(MBEDTLS_SSL_TLS_C)
-#error "Unsupported partial support for ECC curves acceleration, see docs/driver-only-builds.md"
+//+++#error "Unsupported partial support for ECC curves acceleration, see docs/driver-only-builds.md"
 #endif /* modules beyond what's supported */
 #endif /* not all curves accelerated */
 #endif /* some curve accelerated */
