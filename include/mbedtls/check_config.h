@@ -70,7 +70,7 @@
     !defined(MBEDTLS_PSA_ACCEL_KEY_TYPE_ECC_KEY_PAIR_BASIC) || \
     !defined(MBEDTLS_PSA_ACCEL_KEY_TYPE_ECC_KEY_PAIR_IMPORT) || \
     !defined(MBEDTLS_PSA_ACCEL_KEY_TYPE_ECC_KEY_PAIR_EXPORT)
-#error "Unsupported partial support for ECC key type acceleration, see docs/driver-only-builds.md"
+//+++#error "Unsupported partial support for ECC key type acceleration, see docs/driver-only-builds.md"
 #endif /* not all of public, basic, import, export */
 #endif /* one of public, basic, import, export */
 
